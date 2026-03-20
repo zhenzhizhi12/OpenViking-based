@@ -1,0 +1,28 @@
+{
+  "api": {
+    "api_base": "https://api.siliconflow.cn/v1",
+    "api_key": "YOUR_SILICONFLOW_API_KEY"
+  },
+  "models": {
+    "embedding_model": "Qwen/Qwen3-Embedding-8B",
+    "embedding_dimension": 1024,
+    "vlm_model": "Pro/zai-org/GLM-4.7"
+  },
+  "openviking": {
+    "host": "127.0.0.1",
+    "port": 1933,
+    "timeout": 120.0,
+    "workspace": "./ov_workspace"
+  },
+  "performance": {
+    "embedding_max_concurrent": 10,
+    "vlm_max_concurrent": 20
+  },
+  "ui": {
+    "basic_port": 7860,
+    "plus_port": 7861
+  },
+  "query": {
+    "default_topk": 5
+  }
+}

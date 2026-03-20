@@ -1,0 +1,26 @@
+.runtime_openviking/
+.venv/
+.cache/
+.vscode/
+__pycache__/
+*.pyc
+
+# Local runtime/log artifacts
+*.log
+log.txt
+cangjie_lsp_*_log.txt
+
+# Local data and temp repos (do not publish by default)
+temp_repos/
+
+# Share ov_workspace directly, but ignore redundant archives and runtime db lock/log files
+ov_workspace/**/*.zip
+ov_workspace/**/LOCK
+ov_workspace/**/LOG
+ov_workspace/**/LOG.old
+
+# Sensitive local config (use project_config.example.json for sharing)
+project_config.json
+
+# Large export artifact (over remote size limits)
+release_data/application-dev-vectors.json
