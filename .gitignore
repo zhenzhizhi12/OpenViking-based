@@ -22,5 +22,5 @@ ov_workspace/**/LOG.old
 # Sensitive local config (use project_config.example.json for sharing)
 project_config.json
 
-# Large export artifact (over remote size limits)
-release_data/application-dev-vectors.json
+# Local release artifacts
+release_data/
